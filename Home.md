@@ -1,6 +1,6 @@
 Welcome to the The-stability-of-the Prisma wiki!
 
-# **Stability the Siemens Prisma 3T**
+# **Stability of the Siemens Prisma 3T**
 
 ## **1. Introduction:**
 The weekly stability tests performed on the Siemens 3T Prisma scanner are published on this page. Methodology of the measurements is based on the approach presented by Robert M. Weisskoff, 1996, MRM, and scans are performed on a manufacturer's provided cylindrical dopped water phantom.
