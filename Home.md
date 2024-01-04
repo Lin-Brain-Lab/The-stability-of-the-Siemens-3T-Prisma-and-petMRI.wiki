@@ -1,5 +1,3 @@
-Welcome to the The-stability-of-the Siemsn 3T Prisma wiki!
-
 # **Stability of the Siemens Prisma 3T**
 
 ## **1. Introduction:**
