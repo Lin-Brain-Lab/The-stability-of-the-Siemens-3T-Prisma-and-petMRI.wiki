@@ -14,4 +14,4 @@ On this page, we show how the weekly stability tests can be performed on the Sie
 ***
 
 ## **3. Results:**
-![Summary](https://github.com/Lin-Brain-Lab/The-stability-of-Prisma/assets/152513951/2124aa6d-1668-4d5b-9608-89b69ea9a031)
+<img width="1278" alt="image" src="https://github.com/Lin-Brain-Lab/The-stability-of-the-Siemens-3T-Prisma/assets/152513951/776654a9-d1f9-4568-b644-110264fef1b4">
