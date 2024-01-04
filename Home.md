@@ -2,12 +2,12 @@ Welcome to the The-stability-of-Prisma wiki!
 
 # **Stability test of the Siemens Prisma 3T**
 
-## **1- Introduction:**
+## **1. Introduction:**
 The weekly stability test results performed on the Siemens 3T Prisma scanner are published on this page. Methodology of the measurements is based on the approach presented by Robert M. Weisskoff, 1996, MRM, and scans are performed on a manufacturer's provided cylindrical dopped water phantom.
 
 ***
 
-## **2- Protocol:**
+## **2. Protocol:**
 
 <img width="539" alt="image" src="https://github.com/Lin-Brain-Lab/The-stability-of-Prisma/assets/152513951/dff9bccd-9de4-4b95-a245-a5b68ca8bb1a">
 
@@ -15,5 +15,5 @@ The weekly stability test results performed on the Siemens 3T Prisma scanner are
 
 ***
 
-## **3- Results:**
+## **3. Results:**
 ![Summary](https://github.com/Lin-Brain-Lab/The-stability-of-Prisma/assets/152513951/2124aa6d-1668-4d5b-9608-89b69ea9a031)
