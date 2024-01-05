@@ -27,8 +27,7 @@ Following table shows the calculated Fn for 10 increasing ROI's from left to rig
 
 
 
+```mermaid
 
-pie
-"Dogs" : 386
-"Cats" : 85.9
-"Rats" : 15
+
+```
