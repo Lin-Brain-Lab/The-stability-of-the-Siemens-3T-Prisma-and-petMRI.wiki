@@ -26,7 +26,9 @@ Following table shows the calculated Fn for 10 increasing ROI's from left to rig
 | 2024.01.04  | 0.0044 | 0.0027 | 0.0022 | 0.0020 | 0.0018 | 0.0018 | 0.0018 | 0.0018 | 0.0017 | 0.0017 |
 
 
-The results are also summarized in the following figure:
 
 
-<img width="1278" alt="image" src="https://github.com/Lin-Brain-Lab/The-stability-of-the-Siemens-3T-Prisma/assets/152513951/776654a9-d1f9-4568-b644-110264fef1b4">
+pie
+"Dogs" : 386
+"Cats" : 85.9
+"Rats" : 15
