@@ -13,21 +13,3 @@ On this page, we show how the weekly stability tests can be performed on the Sie
 
 ***
 
-## **3. Results:**
-
-Following table shows the calculated Fn for 10 increasing ROI's from left to right for the performed weekly scans:
-
-
-| Date | ROI 1 | ROI 2 | ROI 4 | ROI 5 | ROI 6 | ROI 7 | ROI 8 | ROI 9 | ROI 10 |
-|  --- |  ---  |  ---  |  ---  |  ---  |  ---  |  ---  |  ---  |  ---  |  ---  |
-| 2023.11.30  | 0.0047 | 0.0029 | 0.0024 | 0.0022 | 0.0021 | 0.0020 | 0.0019 | 0.0019 | 0.0019 | 0.0019 |
-| 2023.12.08  | 0.0044 | 0.0028 | 0.0023 | 0.0021 | 0.0020 | 0.0020 | 0.0020 | 0.0019 | 0.0019 | 0.0019 |
-| 2023.12.14  | 0.0043 | 0.0026 | 0.0022 | 0.0019 | 0.0017 | 0.0017 | 0.0016 | 0.0016 | 0.0016 | 0.0016 |
-| 2024.01.04  | 0.0044 | 0.0027 | 0.0022 | 0.0020 | 0.0018 | 0.0018 | 0.0018 | 0.0018 | 0.0017 | 0.0017 |
-
-
-
-```mermaid
-
-
-```
