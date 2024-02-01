@@ -14,6 +14,7 @@ For the purpose of these measurements, we use the EPI protocol for our routine f
 
 <img width="516" alt="image" src="https://github.com/Lin-Brain-Lab/The-stability-of-Prisma/assets/152513951/a1995fcb-af19-4fd1-a14a-4a7ec8a295be">
 
+### **2.2. Protocol for PetMRI stability tests:**
 
 ***
 
